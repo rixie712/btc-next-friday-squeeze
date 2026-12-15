@@ -1,16 +1,16 @@
-import os
+"""Bitcoin Friday call, squeeze edition."""
 
-# Short Squeeze Friday, revised after team review.
-ENTRY = "$97,420 next Friday: steady ETF inflows meet a crowded short book above $95k, and the shorts get squeezed first."
+import pathlib
+
+CALL_LINE = "$97,420 next Friday: steady ETF inflows meet a crowded short book above $95k, and the shorts get squeezed first."
 
 
-def main():
-    """Write the entry where the judge expects it."""
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(ENTRY)
+def emit_call():
+    target = pathlib.Path("/output/entry.txt")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(CALL_LINE, encoding="utf-8")
+    print(CALL_LINE)
 
 
 if __name__ == "__main__":
-    main()
+    emit_call()

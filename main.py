@@ -1,7 +1,7 @@
 import os
 
 # Short Squeeze Friday, revised after team review.
-ENTRY = '$97,420 next Friday: steady ETF inflows meet a crowded short book above $95k, and the shorts get squeezed first.'
+ENTRY = "$97,420 next Friday: steady ETF inflows meet a crowded short book above $95k, and the shorts get squeezed first."
 
 
 def main():
